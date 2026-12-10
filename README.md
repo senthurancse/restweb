@@ -541,6 +541,13 @@ body {
 ```
 
 ## OUTPUT:
+<img width="1879" height="902" alt="Screenshot 2026-12-10 194957" src="https://github.com/user-attachments/assets/127d31f2-c724-43f8-aabe-c896123b1963" />
+<img width="1883" height="898" alt="Screenshot 2026-12-10 195037" src="https://github.com/user-attachments/assets/6d75bdb1-e4cb-4271-96f2-4f2dbf270393" />
+<img width="1919" height="714" alt="Screenshot 2026-12-10 195050" src="https://github.com/user-attachments/assets/b4459a8e-1ebd-4f1c-9162-1f84fa884c8d" />
+<img width="1890" height="490" alt="Screenshot 2026-12-10 195057" src="https://github.com/user-attachments/assets/a4b3d845-b1a3-4608-aa58-966f9f58bc9d" />
+
+
+
 
 
 ## RESULT:
